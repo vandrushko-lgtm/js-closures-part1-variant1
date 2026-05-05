@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Паттерни Замикань: Лічильники</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>📦 Closure Patterns Lab</h1>
+      <p>Інкапсуляція стану, Module Pattern та трекінг історії</p>
+    </header>
+
+    <div class="dashboard">
+      <div class="controls">
+        <!-- 1. Базовий -->
+        <div class="control-box">
+          <h3>1. Basic Counter</h3>
+          <button id="btnBasicInc" class="btn primary">+ Increment</button>
+          <button id="btnBasicDec" class="btn outline">- Decrement</button>
+        </div>
+
+        <!-- 2. Лімітований -->
+        <div class="control-box">
+          <h3>2. Limited (Min: 0, Max: 5)</h3>
+          <button id="btnLimInc" class="btn primary">+ Increment</button>
+          <button id="btnLimDec" class="btn outline">- Decrement</button>
+        </div>
+
+        <!-- 3. Кроковий -->
+        <div class="control-box">
+          <h3>3. Step Counter (Step: 10)</h3>
+          <button id="btnStepInc" class="btn primary">+ Add Step</button>
+          <button id="btnStepDec" class="btn outline">- Sub Step</button>
+        </div>
+
+        <!-- 4. Іменний з історією -->
+        <div class="control-box highlight-box">
+          <h3>4. Named + History (User_1)</h3>
+          <button id="btnNamedInc" class="btn accent">+ Increment</button>
+          <button id="btnNamedDec" class="btn outline">- Decrement</button>
+          <button id="btnNamedHist" class="btn warning">📜 Показати історію</button>
+        </div>
+        
+        <button id="btnClear" class="btn secondary" style="margin-top: 10px;">Очистити консоль</button>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="title">System Output</span>
+        </div>
+        <pre id="output">Завантаження Module Patterns... Готово.</pre>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
